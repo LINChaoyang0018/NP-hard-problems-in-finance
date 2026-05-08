@@ -1,7 +1,0 @@
-,3 Assets (ms),4 Assets (ms),5 Assets (ms),6 Assets (ms),7 Assets (ms),8 Assets (ms),9 Assets (ms),10 Assets (ms)
-Classical (Interior Point),25.10,14.88,11.82,13.73,16.26,12.71,25.21,49.46
-Classical (Lagrangian),10.39,10.32,13.40,3.50,11.82,21.13,13.37,8.38
-Cardinality (Exact),51.94,193.51,576.35,944.09,2428.52,3663.26,7814.27,15054.34
-Cardinality (Greedy),13.35,14.74,14.18,16.53,34.99,12.09,29.72,13.40
-Minimum Transaction Lots (Exact),3.65,28.71,116.74,697.29,3847.16,44001.43,113342.59,810336.58
-Minimum Transaction Lots (Rounding),14.06,22.30,42.00,16.57,12.70,16.04,33.66,18.34

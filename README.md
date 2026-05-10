@@ -47,7 +47,7 @@ The notebooks use fixed seeds and intentionally small instance sizes. Each retai
 
 ## Environment
 
-The notebooks use standard scientific Python tools:
+The notebooks use standard scientific Python tools
 
 - `numpy`
 - `pandas`
